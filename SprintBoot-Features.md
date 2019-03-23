@@ -1,8 +1,9 @@
 @SpringBootApplication
 public class SpringBootSimpleApplication {
-public static void main(String[] args) {
-SpringApplication.run(SpringBootSimpleApplication.class, args);
-}
+
+	public static void main(String[] args) {
+		SpringApplication.run(SpringBootSimpleApplication.class, args);
+	}
 }
 
 * @SpringBootApplication is actually the combination of @ComponentScan, @Configuration and @EnableAutoConfiguration
@@ -26,16 +27,18 @@ Everytime you run the application you can see a banner being displayed at the be
 
 @SpringBootApplication
 public class SpringBootSimpleApplication {
-public static void main(String[] args) {
-SpringApplication app = new SpringApplication(SpringBootSimpleApplication.class);
-app.setBanner(new Banner() {
-@Override
-public void printBanner(Environment environment, Class<?> sourceClass,
-PrintStream out) {
-out.print("\n\n\tThis is my own banner!\n\n".toUpperCase());
-}
-});
-app.run(args);
-}
+
+	public static void main(String[] args) {
+		//SpringApplication.run(SpringBootSimpleApplication.class, args);
+		SpringApplication app = new SpringApplication(SpringBootSimpleApplication.class);
+		app.setBanner(new Banner() {
+			@Override
+			public void printBanner(Environment environment, Class<?> sourceClass, PrintStream out) {
+				// TODO Auto-generated method stub
+				
+			}
+		});
+	}
+
 }
 
