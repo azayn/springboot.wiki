@@ -32,3 +32,17 @@ public class SpringBootSimpleApplication {
 	}
 }
 
+# SpringApplicationBuilder
+The SpringApplicationBuilder class provides a fluent API and is a builder for SpringApplication and ApplicationContext instances. Everything that I showed you so far (with the SpringApplication) can be set with this builder. This is another way to configure your Spring Boot application. 
+
+@SpringBootApplication
+public class SpringBootSimpleApplication {
+
+	public static void main(String[] args) {
+		new SpringApplicationBuilder()
+		.bannerMode(Banner.Mode.OFF)
+		.sources(SpringApplication.class)
+		.run(args);
+	}
+}
+
